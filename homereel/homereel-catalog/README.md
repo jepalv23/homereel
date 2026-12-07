@@ -4,8 +4,6 @@ A tiny command-line catalog for your home movie collection. Point it at the
 folder on your NAS, external drive, or media PC, and it builds a searchable
 library where you can track what you've watched and rate what you liked.
 
-![CI](https://github.com/jepalv23/homereel/actions/workflows/ci.yml/badge.svg)
-
 ## Features
 - Scans folders recursively for video files
 - Guesses title and year from messy filenames (`The.Matrix.1999.1080p.mkv` → *The Matrix (1999)*)
